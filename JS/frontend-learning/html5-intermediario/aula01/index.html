@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listas</title>
+    <style>
+        body {
+            background-color: grey;
+        }
+
+        * {
+            font-family:Arial, Helvetica, sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <!--
+        ul -> Unordered List (lista não ordenada)
+        ol -> Ordered List (Lista ordenada)
+        Li -> List Item (Item da Lista)
+    -->
+    <h2>Lista não ordenada (menus)</h2>
+
+    <ul style="list-style: circle;">
+        <li>Veículos</li>
+        <li>
+            Tecnologia
+                <ul>
+                    <li>Celulares e tlefones</li>
+                    <li>Câmeras e acessórios</li>
+                </ul>
+        </li>
+    </ul>
+
+
+    <h2>Lista ordenada (lista de compras)</h2>
+    <!--
+    type="1" 1, a, A, i, I
+    style="list-style-type: upper-roman;"
+    -->
+
+    <ol>
+        <li>Melancia</li>
+        <li>Banana</li>
+        <li>Goiaba</li>
+        <li>
+            Geleia 
+            <ol>
+                <li>sub item de geléia</li>
+            </ol>
+        </li>
+    </ol>
+</body>
+</html>
